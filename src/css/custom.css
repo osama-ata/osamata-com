@@ -167,3 +167,10 @@ a {
 .markdown {
   text-align: justify;
 }
+
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown table {
+  text-align: left;
+}

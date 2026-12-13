@@ -128,6 +128,13 @@ const config = {
         redirects: [
           { from: '/about', to: '/services' },
           { from: '/landing', to: '/services' },
+          { from: '/docs/explanations/roadmap', to: '/docs/' },
+          { from: '/docs/how-to-guides/roadmap', to: '/docs/' },
+          { from: '/docs/tutorials/roadmap', to: '/docs/' },
+          { from: '/docs/reference/roadmap', to: '/docs/' },
+          { from: '/docs/category/explanations', to: '/docs/' },
+          { from: '/docs/category/how-to-guides', to: '/docs/' },
+          { from: '/docs/category/tutorials', to: '/docs/' },
         ],
       },
     ],
@@ -184,7 +191,7 @@ const config = {
           { to: '/blog', label: 'Blog', position: 'left' },
           { to: '/services', label: 'Services', position: 'left' },
           { to: '/cv', label: 'CV', position: 'left' },
-          { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Learn' },
+          { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Guides' },
           // {type: 'localeDropdown'},
           // {href: 'https://www.linkedin.com/in/osamata/', label: 'LinkedIn', position: 'right'},
         ],
@@ -195,10 +202,8 @@ const config = {
           {
             title: 'Learn',
             items: [
-              { label: 'Explanations', to: '/docs/category/explanations' },
-              { label: 'Tutorials', to: '/docs/category/tutorials' },
-              { label: 'How-to Guides', to: '/docs/category/how-to-guides' },
-              { label: 'References', to: '/docs/category/references' },
+              { label: 'Guides', to: '/docs/' },
+              { label: 'Definitions', to: '/docs/reference/definitions' },
             ],
           },
           {

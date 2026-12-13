@@ -30,6 +30,14 @@ Guidance for AI coding agents and contributors working in this repository.
    - `npm run serve`
 5. Commit or push only when the author asks, since pushing `main` deploys.
 
+## What goes where
+
+- osamata.com `/docs`: the author's practitioner guides, one task each.
+- `ccm-bok` repo: the reference body of knowledge. Do not rebuild it here.
+- ontology.awesome-aeco.org: terms and links between standards.
+
+Guide rules: write in original words, cite standards by name and clause, never copy contract or book text, and keep `draft: true` in the front matter until the author has reviewed the guide. Draft pages show in `npm run start` and are left out of production builds.
+
 ## Content and MDX Conventions
 
 - Prefer `.mdx` for files that contain MDX/JSX syntax.
