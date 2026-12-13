@@ -9,13 +9,26 @@ Guidance for AI coding agents and contributors working in this repository.
 - Node requirement: >=20
 - Core docs/blog content is under docs and blog
 
+## Deployment (checked 13 Dec 2026)
+
+- Host: Cloudflare Pages, project `osamata-com`, connected to GitHub `osama-ata/osamata-com`.
+- **A push to `main` publishes to production** (https://osamata.com) automatically. There is no separate approval or CI gate.
+- Pushes to other branches create Cloudflare preview deployments.
+- Pages runs `npm run build` and serves `build/`. Node version comes from `.nvmrc` (22).
+- Domains: `osamata.com` and `osamata-com.pages.dev`; `www.osamata.com` redirects to the apex.
+- Build settings live in the Cloudflare dashboard, not in this repo (no Wrangler config or GitHub Actions workflow).
+- Do not use `npm run deploy` (`docusaurus deploy`) or the GitHub Pages steps in `README.md`; they are Docusaurus boilerplate and not how this site ships.
+- To verify a release, check the Cloudflare Pages check run on the commit, then the live page.
+
 ## Expected Workflow
 
-1. Make focused, minimal edits.
-2. Validate with a production build before handing off:
+1. `git pull --ff-only` first; the local checkout can lag behind `origin/main`.
+2. Make focused, minimal edits.
+3. Validate with a production build before handing off:
    - `npm run build`
-3. If needed, preview output locally:
+4. If needed, preview output locally:
    - `npm run serve`
+5. Commit or push only when the author asks, since pushing `main` deploys.
 
 ## Content and MDX Conventions
 
@@ -37,3 +50,4 @@ Guidance for AI coding agents and contributors working in this repository.
 - Do not commit secrets or environment-specific credentials.
 - Avoid broad refactors unless explicitly requested.
 - Preserve existing writing style and information architecture.
+- No AI attribution in commit messages, pull requests or files.
