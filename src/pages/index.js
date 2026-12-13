@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 import Layout from '@theme/Layout';
-import IntroductionSection from '../components/IntroSection';
+import Highlights from '../components/Highlights';
 import ProofSection from '../components/ProofSection';
 import SEOComp from '../components/SEOComp';
 
@@ -15,13 +15,17 @@ function HomepageHeader() {
   return (
     <header className={styles.heroBanner}>
       <div className={clsx('container', styles.heroInner)}>
-        <Heading as="h1" className={styles.heroTitle}>
-          Driving Contracts and Claims Success with Expertise, Leadership, and Technology
-        </Heading>
+        <img className={styles.heroPhoto} src="/img/osama-ata.jpg" alt="Osama Ata" width="128" height="128" />
+        <Heading as="h1" className={styles.heroTitle}>Osama Ata</Heading>
         <p className={styles.heroSubtitle}>
-          Transforming construction contract management and claims handling through
-          leadership, technology-driven solutions, and optimized processes for sustainable results.
+          Contracts manager who builds AI and openBIM tools for construction.
+          MCIArb, working on infrastructure and water projects in Saudi Arabia and Egypt.
         </p>
+        <div className={styles.buttons}>
+          <Link className="button button--primary button--lg" to="/projects">Projects</Link>
+          <Link className="button button--secondary button--lg" to="/cv">CV</Link>
+          <Link className="button button--secondary button--lg" to="/services">Contact</Link>
+        </div>
       </div>
     </header>
   );
@@ -38,7 +42,7 @@ export default function Home() {
       <HomepageHeader />
 
       <main>
-        <IntroductionSection />
+        <Highlights />
         <ProofSection />
       </main>
     </Layout>

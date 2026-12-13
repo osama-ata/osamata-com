@@ -5,7 +5,7 @@ export default function Avatar() {
         <>
 
             <div className="avatar avatar--vertical">
-                <img className="avatar__photo avatar__photo--xl" alt="Osama Ata" src="https://github.com/osama-ata.png" />
+                <img className="avatar__photo avatar__photo--xl" alt="Osama Ata" src="/img/osama-ata.jpg" />
                 <div className="avatar__intro">
                     <div className="avatar__name">Osama Ata</div>
                     <small class="avatar__subtitle">Contracts Manager, Interested in Technology and Innovation.</small>

@@ -13,7 +13,7 @@ export default function FooterWrapper(props) {
         <aside className={styles.box} aria-label="About the author">
           <img
             className={styles.avatar}
-            src="https://github.com/osama-ata.png"
+            src="/img/osama-ata.jpg"
             alt="Osama Ata"
             width="72"
             height="72"

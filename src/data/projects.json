@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Awesome AECO",
+    "problem": "Teams rebuild AECO utilities because existing open-source tools are hard to find.",
+    "built": "A curated, searchable directory of open-source tools for architecture, engineering, construction and operations.",
+    "url": "https://awesome-aeco.org",
+    "linkLabel": "awesome-aeco.org",
+    "featured": true
+  },
+  {
+    "name": "P6 XER MCP server",
+    "problem": "Checking a Primavera P6 schedule usually means opening P6 and working through it by hand.",
+    "built": "A Model Context Protocol server that lets AI assistants read .xer files: critical path, earned value, DCMA 14-point checks and update comparison.",
+    "url": "https://github.com/awesome-aeco/p6xer-mcp-server",
+    "linkLabel": "GitHub",
+    "featured": true
+  },
+  {
+    "name": "Capital delivery ontology",
+    "problem": "Contract, cost and delay terms differ between standards, so data does not connect.",
+    "built": "An OWL 2 and SHACL ontology suite for capital delivery and contracts.",
+    "url": "https://ontology.awesome-aeco.org",
+    "linkLabel": "Ontology portal",
+    "featured": true
+  },
+  {
+    "name": "Awesome AECO MCP server",
+    "problem": "AI coding agents do not know which AECO libraries already exist.",
+    "built": "A server that lets agents search the Awesome AECO directory before building something new.",
+    "url": "https://github.com/awesome-aeco/awesome-aeco-mcp",
+    "linkLabel": "GitHub"
+  },
+  {
+    "name": "BIM Guard",
+    "problem": "Checking IFC models against project requirements is slow and inconsistent.",
+    "built": "A team-built openBIM compliance application that validates IFC models and generates reports.",
+    "url": "https://github.com/maicen/bim-guard",
+    "linkLabel": "GitHub"
+  },
+  {
+    "name": "MAICEN coursework",
+    "problem": "Applying AI methods to real architecture and construction tasks.",
+    "built": "Assignments and prototypes from the Master's in AI for Architecture and Construction.",
+    "url": "https://github.com/osama-ata/MAICEN",
+    "linkLabel": "GitHub"
+  }
+]

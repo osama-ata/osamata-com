@@ -8,9 +8,9 @@ export default function SEOComp() {
     return (
         <Head>
 
-            <title>Contracts Management Services | Osama Ata | Construction Projects in Egypt and KSA</title>
+            <title>Osama Ata | Construction Contracts, AI and openBIM</title>
             <meta name="description"
-                content="Professional contracts management, claims management, and dispute resolution services by Osama Ata. Experienced in construction projects across Egypt and Saudi Arabia (KSA), including NEOM and the Red Sea Project." />
+                content="Osama Ata is a contracts manager (MCIArb) who builds open-source AI and openBIM tools for construction, with project experience in Saudi Arabia and Egypt." />
 
             <meta name="robots" content="index, follow" />
             <meta charset="utf-8" />
@@ -22,19 +22,19 @@ export default function SEOComp() {
             <meta name="author" content="Osama Ata" />
 
 
-            <meta property="og:title" content="Contracts Management Services | Osama Ata" />
+            <meta property="og:title" content="Osama Ata | Construction Contracts, AI and openBIM" />
             <meta property="og:description"
-                content="Expert contracts management, claims management, and dispute resolution services in Egypt and KSA." />
-            <meta property="og:image" content="https://osamata.com/apple-touch-icon.png" />
+                content="Osama Ata is a contracts manager (MCIArb) who builds open-source AI and openBIM tools for construction, with project experience in Saudi Arabia and Egypt." />
+            <meta property="og:image" content="https://osamata.com/img/social-card.png" />
             <meta property="og:url" content="https://osamata.com/" />
             <meta property="og:type" content="website" />
 
 
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="Contracts Management Services | Osama Ata" />
+            <meta name="twitter:title" content="Osama Ata | Construction Contracts, AI and openBIM" />
             <meta name="twitter:description"
-                content="Expert contracts management, claims management, and dispute resolution services in Egypt and KSA." />
-            <meta name="twitter:image" content="https://osamata.com/apple-touch-icon.png" />
+                content="Osama Ata is a contracts manager (MCIArb) who builds open-source AI and openBIM tools for construction, with project experience in Saudi Arabia and Egypt." />
+            <meta name="twitter:image" content="https://osamata.com/img/social-card.png" />
 
 
             <script type="application/ld+json">

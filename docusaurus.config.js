@@ -125,14 +125,17 @@ const config = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        redirects: [{ from: '/about', to: '/services' }],
+        redirects: [
+          { from: '/about', to: '/services' },
+          { from: '/landing', to: '/services' },
+        ],
       },
     ],
     [
       '@signalwire/docusaurus-plugin-llms-txt',
       {
         siteTitle: 'Osama Ata',
-        siteDescription: 'Construction contracts, claims, and PPP documentation.',
+        siteDescription: 'Construction contracts and claims, and open-source AI and openBIM tools for AECO.',
         depth: 2,
         content: {
           enableMarkdownFiles: true,
@@ -168,8 +171,7 @@ const config = {
         disableSwitch: true,
         respectPrefersColorScheme: false,
       },
-      // Replace with your project's social card
-      // image: 'img/docusaurus-social-card.jpg',
+      image: 'img/social-card.png',
       navbar: {
         // title: 'OA',
         // logo: {alt: 'OSAMA ATA Logo', src: 'img/diamond-logo.svg'},
@@ -178,9 +180,11 @@ const config = {
         hideOnScroll: false,
 
         items: [
-          { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Learn' },
+          { to: '/projects', label: 'Projects', position: 'left' },
           { to: '/blog', label: 'Blog', position: 'left' },
           { to: '/services', label: 'Services', position: 'left' },
+          { to: '/cv', label: 'CV', position: 'left' },
+          { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Learn' },
           // {type: 'localeDropdown'},
           // {href: 'https://www.linkedin.com/in/osamata/', label: 'LinkedIn', position: 'right'},
         ],
@@ -203,7 +207,8 @@ const config = {
               { label: 'Jus Connect', href: 'https://jusconnect.com/en/p/osama-ata' },
               { label: 'CIArb Profile', href: 'https://www.ciarb.org/member-directory/profile/?id=f2c4f170-ad4c-ea11-a812-000d3a86ad30' },
               { label: 'LinkedIn', href: 'https://www.linkedin.com/in/osamata' },
-              { label: 'Github', href: 'https://github.com/osama-ata' },
+              { label: 'GitHub', href: 'https://github.com/osama-ata' },
+              { label: 'Awesome AECO', href: 'https://awesome-aeco.org' },
             ],
           },
           {
@@ -217,6 +222,7 @@ const config = {
             items: [
               { label: 'Blog', to: '/blog' },
               { label: 'Authors', to: '/blog/authors' },
+              { label: 'Projects', to: '/projects' },
               { label: 'CV', to: '/cv' },
             ],
           },
@@ -230,7 +236,6 @@ const config = {
 
       metadata: [
         { name: 'keywords', content: 'Osama Ata, Contracts, Claims, Legal, Construction, FIDIC, Saudi Arabia' },
-        { name: "og:image", content: "https://osamata.com/apple-touch-icon.png" },
         { property: "og:type", content: "profile" },
         { property: "profile:first_name", content: "Osama" },
         { property: "profile:last_name", content: "Ata" },

@@ -1,0 +1,16 @@
+.section {
+  border-top: 1px solid var(--oa-border-warm);
+  padding: 3.5rem 0;
+}
+
+.list {
+  display: grid;
+  gap: 1.25rem 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin: 1.5rem 0;
+}
+
+.list dd {
+  color: var(--oa-olive-gray);
+  margin: 0;
+}

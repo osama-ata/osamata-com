@@ -1,0 +1,23 @@
+.card {
+  background: var(--oa-ivory);
+  border: 1px solid var(--oa-border-cream);
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0 4px 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+}
+
+.title {
+  font-size: 1.3rem;
+}
+
+.problem {
+  color: var(--oa-olive-gray);
+}
+
+.link {
+  font-weight: 600;
+  margin-top: auto;
+}

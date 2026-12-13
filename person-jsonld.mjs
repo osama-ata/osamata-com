@@ -5,10 +5,12 @@ const personJsonLd = {
         "@id": "https://www.wikidata.org/entity/Q132189472",
         "name": "Osama Ata",
         "url": "https://osamata.com/cv/",
+        "image": "https://osamata.com/img/osama-ata.jpg",
         "sameAs": [
             "https://www.wikidata.org/wiki/Q132189472",
             "https://www.linkedin.com/in/osamata",
             "https://github.com/osama-ata",
+            "https://github.com/awesome-aeco",
             "https://orcid.org/0009-0006-2951-5712",
             "https://www.ciarb.org/member-directory/profile/?id=f2c4f170-ad4c-ea11-a812-000d3a86ad30"
         ],
@@ -20,6 +22,11 @@ const personJsonLd = {
         },
         "alternateName": "Osama Mostafa",
         "alumniOf": [
+            {
+                "@type": "EducationalOrganization",
+                "name": "Universidad de Barcelona",
+                "url": "https://www.ub.edu"
+            },
             {
                 "@type": "EducationalOrganization",
                 "@id": "https://www.wikidata.org/wiki/Q4116236",
@@ -43,7 +50,11 @@ const personJsonLd = {
             "Procurement",
             "Claims Management",
             "Construction Law",
-            "FIDIC"],
+            "FIDIC",
+            "Artificial Intelligence in Construction",
+            "Building Information Modelling",
+            "openBIM",
+            "Knowledge Graphs"],
         "hasOccupation": [
             {
                 "@type": "Occupation",
