@@ -50,11 +50,6 @@ export default function SEOComp() {
                         "@type": "PostalAddress",
                         "addressCountry": "Saudi Arabia"
                     },
-                    "contactPoint": {
-                        "@type": "ContactPoint",
-                        "telephone": "+966507093368",
-                        "contactType": "Customer Service"
-                    },
                     "sameAs": [
                         "https://www.linkedin.com/in/osamata/"
                     ]
